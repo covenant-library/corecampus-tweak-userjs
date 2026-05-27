@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         CoreCampus Photo Loader
 // @namespace    http://library.covenantseminary.edu/
-// @version      2026-05-27
+// @version      2026-05-27b
 // @description  Highlight the student photo load
 // @author       Steve Jamieson
 // @match        https://cov-web.scansoftware.com/cafeweb/tapestry?service=external/DocAndPicUploadsPage*
 // @icon         https://cov-web.scansoftware.com/favicon.ico
 // @grant        GM_addStyle
+// @updateURL    https://github.com/covenant-library/corecampus-tweak-userjs/raw/refs/heads/main/corecampus-tweak.user.js
+// @downloadURL  https://github.com/covenant-library/corecampus-tweak-userjs/raw/refs/heads/main/corecampus-tweak.user.js
 // ==/UserScript==
 
 (function() {
